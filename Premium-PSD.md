@@ -2,7 +2,7 @@ PSD files are Photoshop document files that are used to create pictures with lay
 
 To open a psd file, you'll need to install Photoshop software on your computer, and you'll need to know how to extract pictures from those psd files.
 
-[Premium PSD](https://graphizy.com/) is the best place to go if you want to create great online graphics. Everybody has created hundreds of PSDs in the previous two years, including buttons, icons, web kits, templates, backgrounds, textures, and much more.Color a scene quickly, merge various landscapes to make a new one, transfer colors from one image to another, or alter someone's attitude, age, or position.
+[Premium PSD](https://graphizy.com/search?keyword=Premium+PSD) is the best place to go if you want to create great online graphics. Everybody has created hundreds of PSDs in the previous two years, including buttons, icons, web kits, templates, backgrounds, textures, and much more.Color a scene quickly, merge various landscapes to make a new one, transfer colors from one image to another, or alter someone's attitude, age, or position.
 Before you throw away your PSD file, think about the advantages it can provide. Photoshop is perhaps the greatest photo editing software on the market, with strong capabilities like batch editing, background removal, and photo-in-photo effects.
 
 Many of these functions are dependent on Adobe's PSD files. Don't forget to save your photographs in a larger size once you've finished producing them. JPG and PNG are excellent choices for this, especially if you want to share your photographs online.
